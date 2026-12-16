@@ -1,1 +1,22 @@
-{}
+{
+  "Germania": {
+    "ch2_before": "2026-12-13 04:19:20",
+    "login_back_at": null
+  },
+  "Teutonia": {
+    "ch2_before": "2026-12-09 14:01:20",
+    "login_back_at": null
+  },
+  "Europe": {
+    "ch2_before": "2026-12-09 10:32:17",
+    "login_back_at": null
+  },
+  "Iberia": {
+    "ch2_before": "2026-12-09 10:31:46",
+    "login_back_at": null
+  },
+  "Italia": {
+    "ch2_before": "2026-12-16 05:09:21",
+    "login_back_at": null
+  }
+}
